@@ -1,3 +1,3 @@
 * [Home](home)
 * [Tools](tools)
-   * [netdiscover](netdiscover)
+   * [NetDiscover](netdiscover)
